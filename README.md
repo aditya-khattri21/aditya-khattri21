@@ -8,8 +8,6 @@
 
 <br clear="both">
 
-<img align="right" height="280" src="https://media4.giphy.com/media/QDjpIL6oNCVZ4qzGs7/giphy.gif?cid=ecf05e47cx5k910neskbourrmkb0f33q6ngvv6ocakgw8sec&ep=v1_gifs_search&rid=giphy.gif&ct=g"  />
-
 ###
 
 <h4 align="left">I'm a Developer from India<br><br>- 🔭 I’m working as Infosec Engineer @ PhonePe<br><br>- Former SDE Intern @ CloudSEK. Former Backend Intern @ KoinX<br><br>- 📚 I'm currently learning Go , Rust<br><br>- 💬 Ask me about JS/TS , Node.js , Go and DBs<br><br>- 👯 I am open to collaborate on Open-Source / Projects.<br><br>- ⚡ In my free time I watch F1 , play FPS and follow Defence Tech.<br><br>- 📫 How to reach me : <a href="mailto:adityakhattri123@gmail.com">adityakhattri123@gmail.com</a></h4>
